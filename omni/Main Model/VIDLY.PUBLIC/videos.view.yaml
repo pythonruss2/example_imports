@@ -1,0 +1,38 @@
+# Reference this view as vidly_public__videos
+catalog: VIDLY
+schema: PUBLIC
+table_name: VIDEOS
+
+dimensions:
+  title:
+    sql: '"TITLE"'
+
+  id:
+    sql: '"ID"'
+    format: ID
+    primary_key: true
+
+  duration:
+    sql: '"DURATION"'
+
+  content_type:
+    sql: '"CONTENT_TYPE"'
+
+  description:
+    sql: '"DESCRIPTION"'
+
+  audio_language:
+    sql: '"AUDIO_LANGUAGE"'
+
+  image_url:
+    sql: '"IMAGE_URL"'
+
+  parenttitle_year:
+    sql: '"PARENTTITLE_YEAR"'
+
+  parenttitle_title:
+    sql: '"PARENTTITLE_TITLE"'
+
+measures:
+  count:
+    aggregate_type: count

@@ -1,0 +1,3 @@
+# this is the vidly_public__opportunity topic
+joins:
+  vidly_public__account: {}
