@@ -1,0 +1,14 @@
+# Reference this view as vidly_public__account_3
+catalog: VIDLY
+schema: PUBLIC
+table_name: ACCOUNT_3
+
+dimensions:
+  foo: {}
+
+  account_status:
+    sql: '"account.status"'
+
+measures:
+  count:
+    aggregate_type: count

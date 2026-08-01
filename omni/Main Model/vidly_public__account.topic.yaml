@@ -1,0 +1,4 @@
+# this is the vidly_public__account topic
+base_view: vidly_public__account
+
+joins: {}

@@ -1,0 +1,30 @@
+# Reference this view as vidly_public__sfdcuser
+catalog: VIDLY
+schema: PUBLIC
+table_name: SFDCUSER
+
+dimensions:
+  id:
+    sql: '"ID"'
+    format: ID
+    primary_key: true
+
+  first_name:
+    sql: '"FIRST_NAME"'
+
+  last_name:
+    sql: '"LAST_NAME"'
+
+  email:
+    sql: '"EMAIL"'
+
+  role_id:
+    sql: '"ROLE_ID"'
+    format: ID
+
+  created_date:
+    sql: '"CREATED_DATE"'
+
+measures:
+  count:
+    aggregate_type: count
